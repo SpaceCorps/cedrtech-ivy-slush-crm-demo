@@ -1,0 +1,1 @@
+dotnet run -- --data-provider Sqlite --connection-string "Data Source=C:\git\test\test21\db.sqlite" --seed-database --yes-to-all

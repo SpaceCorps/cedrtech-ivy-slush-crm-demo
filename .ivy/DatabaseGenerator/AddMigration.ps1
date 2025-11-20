@@ -1,0 +1,1 @@
+dotnet ef migrations add InitialCreate -- --connection-string "Data Source=C:\git\test\test21\db.sqlite"
